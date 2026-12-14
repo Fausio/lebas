@@ -1,0 +1,17 @@
+{
+  "name": "Lebas",
+  "short_name": "Lebas",
+  "description": "O placar da malta. Quem perde mais leva o título.",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4C430",
+  "theme_color": "#1B1F5E",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
